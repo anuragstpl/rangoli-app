@@ -1,0 +1,20 @@
+12-31 06:22:24.882  1484  1493 W .gms.persistent: Suspending all threads took: 9.029ms
+12-31 06:22:25.892  1145  3404 I IPCThreadState: oneway function results for code 2 on binder at 0x75d45125e850 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 06:22:26.520  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:26.520  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:27.002  1538  2613 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 06:22:27.467  1538  2613 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-31 06:22:27.745  1538  2613 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 06:22:29.683  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.683  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:29.736  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.736  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:29.741  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.741  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:29.743  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.743  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:29.746  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.746  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:29.749  1073  1415 I HeadsetPhoneState: stopListenForPhoneState(), no listener indicates nothing is listening
+12-31 06:22:29.749  1073  1415 W HeadsetPhoneState: startListenForPhoneState, no event to listen
+12-31 06:22:30.230  3339  3806 I Ads     : This request is sent from a test device.

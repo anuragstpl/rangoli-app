@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.rangoli/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.rangoli/.MainActivity
+TotalTime: 1534
+WaitTime: 1536
+Complete
