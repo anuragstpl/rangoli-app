@@ -29,7 +29,7 @@ h1, h2, h3 { font-family: var(--head); font-weight: 400; }
 .btn.reward { background: var(--reward); color: #fff; box-shadow: 0 5px 0 #0a5c40; }
 .btn.ghost { background: transparent; box-shadow: none; color: #f2c9b8; }
 .btn svg { vertical-align: -3px; }
-.icon-btn { color: #fff6e8; }
+.icon-btn { background: rgba(255, 246, 232, 0.14); border: 0; color: #fff6e8; }
 .icon-btn.glass { background: rgba(255, 246, 232, 0.14); border: 0; color: #fff6e8; }
 
 /* home */
@@ -111,3 +111,6 @@ h1, h2, h3 { font-family: var(--head); font-weight: 400; }
 .switch, .settings-row { color: #fff6e8; }
 .result-card .btn.ghost { color: var(--muted); }
 .result-card .btn:not(.primary):not(.reward):not(.ghost) { background: #fbeedb; }
+/* menu buttons side by side on one line: let them share the width, and drop their icons on narrow phones */
+.row > .btn.wide { flex: 1 1 0; min-width: 0; padding: 0 8px; }
+@media (max-width: 400px) { .row > .btn.wide > span:first-child:has(> svg) { display: none; } .row:has(> .btn.wide) { gap: 8px; } }
